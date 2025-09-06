@@ -1,0 +1,7 @@
+Design a system which would facilitate the creation, storage and searching of SBOMs
+How would you implement a Software Bill of Materials (SBOM) for a project, and why is it important?
+What are the key risks in software supply chain security, and how can they be mitigated?
+How would you verify the integrity of a third-party library before including it in a project?
+Describe how you would secure a CI/CD pipeline to prevent supply chain attacks.
+What steps would you take if a dependency in your project is flagged as vulnerable?
+Describe how you would secure new features being developed on top of generative AI systems (MCP Server or Agents). How would you prevent various attack types (prompt injection, elevation of privilege, data compromise, etc)?
